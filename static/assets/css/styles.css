@@ -1,0 +1,96 @@
+:root {
+  --astral-blue: #3da5ff;
+  --deep-space: #0b132b;
+  --stellar-gold: #ffc845;
+  --light-star: #ffe9a6;
+  --star-white: #f5f7fa;
+  --midnight: #121826;
+
+  --bg: var(--deep-space);
+  --surface: var(--midnight);
+
+  --text: var(--star-white);
+  --muted: #b7c0d1;
+
+  --accent: var(--stellar-gold);
+  --accent-blue: var(--astral-blue);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background:
+    radial-gradient(
+      circle at top center,
+      rgba(61, 165, 255, 0.08),
+      transparent 40%
+    ),
+    var(--bg);
+
+  color: var(--text);
+
+  font-family: "Inter", sans-serif;
+}
+
+main {
+  max-width: 900px;
+  margin: auto;
+  padding: 4rem 1.5rem;
+}
+
+section {
+  margin-bottom: 4rem;
+}
+
+.hero {
+  text-align: center;
+  padding: 4rem 0;
+}
+.hero-logo{
+width: 100%;
+max-width: 650px;
+margin: 0 auto 2rem;
+
+}
+.hero h1,
+h1,h2,h3{
+font-family: "Montserrat", sans-serif;
+}
+
+.tagline {
+  font-size: 1.4rem;
+  color: var(--accent);
+  margin-bottom: 1.5rem;
+}
+
+.intro {
+  max-width: 700px;
+  margin: auto;
+}
+
+.badge {
+  display: inline-block;
+  margin-top: 2rem;
+  padding: 0.75rem 1.25rem;
+  border: 1px solid var(--accent);
+  border-radius: 999px;
+}
+
+h2 {
+  margin-bottom: 1rem;
+}
+
+ul {
+  padding-left: 1.5rem;
+}
+
+footer {
+  text-align: center;
+  padding: 2rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  color: var(--muted);
+}
